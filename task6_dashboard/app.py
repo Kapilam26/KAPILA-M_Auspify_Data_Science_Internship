@@ -84,8 +84,7 @@ def forecast(values, h, model):
 # ---------------------------------------------------------------- page
 df = load_data()
 st.title("🎬 Netflix Business Insights Dashboard")
-st.caption("Auspify Data Science Internship | Task 6 | Data: Netflix Movies and TV Shows")
-
+st.caption("Auspify Data Science Internship")
 st.sidebar.header("Filters")
 types = st.sidebar.multiselect("Type", sorted(df["type"].unique()), default=sorted(df["type"].unique()))
 groups = st.sidebar.multiselect("Audience group", sorted(df["rating_group"].unique()),
